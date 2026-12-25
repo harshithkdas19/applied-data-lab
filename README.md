@@ -1,5 +1,7 @@
 # Applied Data Lab
 
+**[Open live dashboard](https://harshithkdas19.github.io/applied-data-lab/)**  ·  [Demand](https://harshithkdas19.github.io/applied-data-lab/demand.html)  ·  [Forecast](https://harshithkdas19.github.io/applied-data-lab/forecast.html)  ·  [Retrieval](https://harshithkdas19.github.io/applied-data-lab/retrieval.html)
+
 Three interactive Python projects. Run any app locally without a cloud account or API key.
 
 | Project | Question | Method |
@@ -8,7 +10,13 @@ Three interactive Python projects. Run any app locally without a cloud account o
 | [Rental forecast](forecast) | Does a model outperform repeating last week? | Rolling backtest of gradient boosting |
 | [Retrieval lab](retrieval) | Do spelling errors hurt search? | Word and character TF-IDF, Hit@k and MRR |
 
+The browser demos use aggregated rental counts, saved predictions and precomputed retrieval scores. Run **python build_demo.py** to refresh the data. The full Python apps also support exports and custom retrieval cases.
+
 ## Run locally
+
+For the browser demos, run **python -m http.server 8080 --bind 127.0.0.1 --directory docs** from the repository root and open http://127.0.0.1:8080/. Windows users can double-click **start-local.bat**. Press Ctrl+C to stop the server.
+
+### Full Streamlit apps
 
 From the repository root with Python 3.12 in a virtual environment, run the install command and choose one app.
 
